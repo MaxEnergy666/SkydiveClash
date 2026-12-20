@@ -1,0 +1,10 @@
+/dist/
+/bin/
+/obj/
+.vs/
+*.user
+*.suo
+*.log
+*.lnk
+*.pending
+*.exe
