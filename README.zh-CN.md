@@ -1,8 +1,6 @@
 [English](README.md)  ·  **简体中文**
 
-<img src="assets/SkydiveClash.png" alt="" align="right" width="88" height="88">
-
-# SkydiveClash
+# SkydiveClash <img src="assets/Skydive.png" alt="Skydive" align="right" width="88" height="88">
 
 在 Windows 上通过 Clash Verge 启动 Skydive。双击启动器后，它会临时指定本机代理，等 Skydive 打开就撤销本次添加的设置。
 

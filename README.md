@@ -1,8 +1,6 @@
 **English**  ·  [简体中文](README.zh-CN.md)
 
-<img src="assets/SkydiveClash.png" alt="" align="right" width="88" height="88">
-
-# SkydiveClash
+# SkydiveClash <img src="assets/Skydive.png" alt="Skydive" align="right" width="88" height="88">
 
 Start Skydive through Clash Verge on Windows. The launcher sets a local proxy just long enough to open Skydive, then removes the settings it added.
 
